@@ -1,0 +1,11 @@
+{
+  "name": "Planroom DWG Viewer",
+  "short_name": "Planroom",
+  "description": "A private, on-device DWG and DXF drawing viewer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101411",
+  "theme_color": "#101411",
+  "orientation": "portrait",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+public/wasm/
+app/src/main/assets/**
+!app/src/main/assets/.gitkeep
+.android-build/
+local.properties
+**/build/
+captures/
+*.tsbuildinfo
+.DS_Store

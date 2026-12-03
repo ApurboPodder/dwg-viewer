@@ -1,0 +1,21 @@
+{
+  "name": "dwg-pocket-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "copy:wasm": "node scripts/copy-wasm.mjs",
+    "dev": "npm run copy:wasm && vite --host 0.0.0.0",
+    "build": "npm run copy:wasm && tsc -b && vite build",
+    "build:android-assets": "npm run build && node scripts/copy-android-assets.mjs",
+    "apk": "npm run build:android-assets && gradlew.bat assembleDebug",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@flyfish-dev/cad-viewer": "^0.8.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
